@@ -1,0 +1,259 @@
+@font-face {
+    font-family: 'CollegiateFLF';
+    src: url('CollegiateFLF.eot');
+    src: url('CollegiateFLF.eot?#iefix') format('embedded-opentype'),
+        url('CollegiateFLF.woff') format('woff'),
+        url('CollegiateFLF.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Arial Narrow';
+    src: url('ArialNarrow-Bold.eot');
+    src: url('ArialNarrow-Bold.eot?#iefix') format('embedded-opentype'),
+        url('ArialNarrow-Bold.woff') format('woff'),
+        url('ArialNarrow-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Krinkes Regular PERSONAL USE';
+    src: url('KrinkesRegularPERSONALUSE.eot');
+    src: url('KrinkesRegularPERSONALUSE.eot?#iefix') format('embedded-opentype'),
+        url('KrinkesRegularPERSONALUSE.woff') format('woff'),
+        url('KrinkesRegularPERSONALUSE.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Bulletto Killa';
+    src: url('BullettoKilla.eot');
+    src: url('BullettoKilla.eot?#iefix') format('embedded-opentype'),
+        url('BullettoKilla.woff') format('woff'),
+        url('BullettoKilla.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'CollegiateBorderFLF';
+    src: url('CollegiateBorderFLF.eot');
+    src: url('CollegiateBorderFLF.eot?#iefix') format('embedded-opentype'),
+        url('CollegiateBorderFLF.woff') format('woff'),
+        url('CollegiateBorderFLF.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Athletic';
+    src: url('Athletic.eot');
+    src: url('Athletic.eot?#iefix') format('embedded-opentype'),
+        url('Athletic.woff') format('woff'),
+        url('Athletic.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'CollegiateBlackFLF';
+    src: url('CollegiateBlackFLF.eot');
+    src: url('CollegiateBlackFLF.eot?#iefix') format('embedded-opentype'),
+        url('CollegiateBlackFLF.woff') format('woff'),
+        url('CollegiateBlackFLF.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'TKD HomeRun Script';
+    src: url('TKDHomeRunScript-roman.eot');
+    src: url('TKDHomeRunScript-roman.eot?#iefix') format('embedded-opentype'),
+        url('TKDHomeRunScript-roman.woff') format('woff'),
+        url('TKDHomeRunScript-roman.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'CollegiateOutlineFLF';
+    src: url('CollegiateOutlineFLF.eot');
+    src: url('CollegiateOutlineFLF.eot?#iefix') format('embedded-opentype'),
+        url('CollegiateOutlineFLF.woff') format('woff'),
+        url('CollegiateOutlineFLF.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SignPainter HouseScript';
+    src: url('SignPainterHouseScript.eot');
+    src: url('SignPainterHouseScript.eot?#iefix') format('embedded-opentype'),
+        url('SignPainterHouseScript.woff') format('woff'),
+        url('SignPainterHouseScript.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Amarillo';
+    src: url('Amarillo.eot');
+    src: url('Amarillo.eot?#iefix') format('embedded-opentype'),
+        url('Amarillo.woff') format('woff'),
+        url('Amarillo.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Aktuelle';
+    src: url('Aktuelle.eot');
+    src: url('Aktuelle.eot?#iefix') format('embedded-opentype'),
+        url('Aktuelle.woff') format('woff'),
+        url('Aktuelle.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'CollegiateInsideFLF';
+    src: url('CollegiateInsideFLF.eot');
+    src: url('CollegiateInsideFLF.eot?#iefix') format('embedded-opentype'),
+        url('CollegiateInsideFLF.woff') format('woff'),
+        url('CollegiateInsideFLF.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Arial';
+    src: url('Arial-BoldMT.eot');
+    src: url('Arial-BoldMT.eot?#iefix') format('embedded-opentype'),
+        url('Arial-BoldMT.woff') format('woff'),
+        url('Arial-BoldMT.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('Montserrat-Bold.eot');
+    src: url('Montserrat-Bold.eot?#iefix') format('embedded-opentype'),
+        url('Montserrat-Bold.woff') format('woff'),
+        url('Montserrat-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Typewriter-Serial';
+    src: url('Typewriter-Serial-Bold.eot');
+    src: url('Typewriter-Serial-Bold.eot?#iefix') format('embedded-opentype'),
+        url('Typewriter-Serial-Bold.woff') format('woff'),
+        url('Typewriter-Serial-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'College';
+    src: url('CollegeBold.eot');
+    src: url('CollegeBold.eot?#iefix') format('embedded-opentype'),
+        url('CollegeBold.woff') format('woff'),
+        url('CollegeBold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Brannboll F PERSONAL USE ONLY';
+    src: url('BrannbollFPERSONALUSEONLY.eot');
+    src: url('BrannbollFPERSONALUSEONLY.eot?#iefix') format('embedded-opentype'),
+        url('BrannbollFPERSONALUSEONLY.woff') format('woff'),
+        url('BrannbollFPERSONALUSEONLY.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Superstar M54';
+    src: url('SuperstarM54.eot');
+    src: url('SuperstarM54.eot?#iefix') format('embedded-opentype'),
+        url('SuperstarM54.woff') format('woff'),
+        url('SuperstarM54.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Arial Rounded MT';
+    src: url('ArialRoundedMTBold.eot');
+    src: url('ArialRoundedMTBold.eot?#iefix') format('embedded-opentype'),
+        url('ArialRoundedMTBold.woff') format('woff'),
+        url('ArialRoundedMTBold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('Montserrat-Regular.eot');
+    src: url('Montserrat-Regular.eot?#iefix') format('embedded-opentype'),
+        url('Montserrat-Regular.woff') format('woff'),
+        url('Montserrat-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Arial Black';
+    src: url('Arial-Black.eot');
+    src: url('Arial-Black.eot?#iefix') format('embedded-opentype'),
+        url('Arial-Black.woff') format('woff'),
+        url('Arial-Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Varsity';
+    src: url('Varsity.eot');
+    src: url('Varsity.eot?#iefix') format('embedded-opentype'),
+        url('Varsity.woff') format('woff'),
+        url('Varsity.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'United Sans SmCd Bd';
+    src: url('UnitedSansSemiCond-Bold.eot');
+    src: url('UnitedSansSemiCond-Bold.eot?#iefix') format('embedded-opentype'),
+        url('UnitedSansSemiCond-Bold.woff') format('woff'),
+        url('UnitedSansSemiCond-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'United Serif SmCd Hv';
+    src: url('UnitedSerifSemiCond-Heavy.eot');
+    src: url('UnitedSerifSemiCond-Heavy.eot?#iefix') format('embedded-opentype'),
+        url('UnitedSerifSemiCond-Heavy.woff') format('woff'),
+        url('UnitedSerifSemiCond-Heavy.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'United Serif SmCd Bd';
+    src: url('UnitedSerifSemiCond-Bold.eot');
+    src: url('UnitedSerifSemiCond-Bold.eot?#iefix') format('embedded-opentype'),
+        url('UnitedSerifSemiCond-Bold.woff') format('woff'),
+        url('UnitedSerifSemiCond-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}

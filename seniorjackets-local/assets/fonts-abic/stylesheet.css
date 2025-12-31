@@ -1,0 +1,129 @@
+@font-face {
+    font-family: 'Nizar Cocon Kurdish';
+    src: url('NizarCoconKurdish-Bold.eot');
+    src: url('NizarCoconKurdish-Bold.eot?#iefix') format('embedded-opentype'),
+        url('NizarCoconKurdish-Bold.woff') format('woff'),
+        url('NizarCoconKurdish-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Ferdaos Zd Normal';
+    src: url('FerdaosZdNormal.eot');
+    src: url('FerdaosZdNormal.eot?#iefix') format('embedded-opentype'),
+        url('FerdaosZdNormal.woff') format('woff'),
+        url('FerdaosZdNormal.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'B Shams';
+    src: url('BShams.eot');
+    src: url('BShams.eot?#iefix') format('embedded-opentype'),
+        url('BShams.woff') format('woff'),
+        url('BShams.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'KacstFarsi';
+    src: url('KacstFarsi.eot');
+    src: url('KacstFarsi.eot?#iefix') format('embedded-opentype'),
+        url('KacstFarsi.woff') format('woff'),
+        url('KacstFarsi.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Sada';
+    src: url('Sada-Bold.eot');
+    src: url('Sada-Bold.eot?#iefix') format('embedded-opentype'),
+        url('Sada-Bold.woff') format('woff'),
+        url('Sada-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'B Fantezy';
+    src: url('BFantezy.eot');
+    src: url('BFantezy.eot?#iefix') format('embedded-opentype'),
+        url('BFantezy.woff') format('woff'),
+        url('BFantezy.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Droid Arabic Naskh';
+    src: url('DroidArabicNaskh-Bold.eot');
+    src: url('DroidArabicNaskh-Bold.eot?#iefix') format('embedded-opentype'),
+        url('DroidArabicNaskh-Bold.woff') format('woff'),
+        url('DroidArabicNaskh-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'HSN sadiyah';
+    src: url('HSN_sadiyah.eot');
+    src: url('HSN_sadiyah.eot?#iefix') format('embedded-opentype'),
+        url('HSN_sadiyah.woff') format('woff'),
+        url('HSN_sadiyah.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'HSN Ibtisam';
+    src: url('HSN_Ibtisam.eot');
+    src: url('HSN_Ibtisam.eot?#iefix') format('embedded-opentype'),
+        url('HSN_Ibtisam.woff') format('woff'),
+        url('HSN_Ibtisam.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Reqaa';
+    src: url('Reqaa.eot');
+    src: url('Reqaa.eot?#iefix') format('embedded-opentype'),
+        url('Reqaa.woff') format('woff'),
+        url('Reqaa.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'BigVesta Arabic Beta';
+    src: url('BigVestaArabicBeta-Bold.eot');
+    src: url('BigVestaArabicBeta-Bold.eot?#iefix') format('embedded-opentype'),
+        url('BigVestaArabicBeta-Bold.woff') format('woff'),
+        url('BigVestaArabicBeta-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Diwani Letter';
+    src: url('DiwaniLetter.eot');
+    src: url('DiwaniLetter.eot?#iefix') format('embedded-opentype'),
+        url('DiwaniLetter.woff') format('woff'),
+        url('DiwaniLetter.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'A Sardar Hoor';
+    src: url('ASardarHoor.eot');
+    src: url('ASardarHoor.eot?#iefix') format('embedded-opentype'),
+        url('ASardarHoor.woff') format('woff'),
+        url('ASardarHoor.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
