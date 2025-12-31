@@ -1,5 +1,5 @@
 {
-  "name": "seniorjackets-local",
+  "name": "seniorjackets",
   "version": "1.0.0",
   "description": "This is a complete local copy of the Senior Jackets Designer web application scraped from `http://designer.seniorjackets.com/`.",
   "main": "api-server.js",
