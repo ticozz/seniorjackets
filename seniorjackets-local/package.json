@@ -1,0 +1,15 @@
+{
+  "name": "seniorjackets-local",
+  "version": "1.0.0",
+  "description": "This is a complete local copy of the Senior Jackets Designer web application scraped from `http://designer.seniorjackets.com/`.",
+  "main": "api-server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "nodemailer": "^7.0.12"
+  }
+}

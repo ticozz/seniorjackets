@@ -17,10 +17,10 @@ A custom jacket designer application that allows users to:
 - Preview and save custom jacket designs
 
 ### Original Website
-- **Live Site**: http://designer.seniorjackets.com/
-- **Parent Company**: Senior Jackets (https://seniorjackets.com/)
-- **Owner**: Buhendi Imperial Trading Brand
-- **Copyright**: © 2017 Senior Jackets
+- **Live Site**: 
+- **Parent Company**: Gulf Professional Clothing
+- **Owner**: Gulf Professional Clothing
+- **Copyright**: © 2025 High-School Senior Jackets
 
 ## Project Structure
 
@@ -425,16 +425,6 @@ POST   /api/export/pdf       // Export to PDF
 
 ## Legal & Licensing
 
-### Original Copyright
-Copyright © 2017 SENIOR JACKETS
-A Buhendi Imperial Trading Brand
-
-### This Copy
-- For educational and reference purposes
-- Local development and testing
-- Not for commercial redistribution
-- Not for public hosting without permission
-
 ### Font Licenses
 Many fonts include "PERSONAL USE" in names:
 - Krinkes Regular PERSONAL USE
@@ -443,13 +433,6 @@ Many fonts include "PERSONAL USE" in names:
 ⚠️ **Note**: Check individual font licenses before commercial use
 
 ## References
-
-### Original URLs
-- Designer: http://designer.seniorjackets.com/
-- Main Site: https://seniorjackets.com/
-- Collections: https://seniorjackets.com/collections/frontpage
-- About: https://seniorjackets.com/pages/about-us
-- Contact: https://seniorjackets.com/pages/contact
 
 ### Technologies
 - Angular Docs: https://angular.io/docs

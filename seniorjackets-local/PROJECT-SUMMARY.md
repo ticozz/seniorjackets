@@ -165,9 +165,9 @@ To fully recreate the website:
 
 ## Copyright & Legal
 
-**Original Website**: Senior Jackets
-**Company**: Buhendi Imperial Trading Brand
-**Copyright**: © 2017 Senior Jackets
+**Original Website**: High-School Senior Jackets
+**Company**: Gulf Professional Clothing
+**Copyright**: © 2025 High-School Senior Jackets
 
 This local copy is for:
 - Educational purposes

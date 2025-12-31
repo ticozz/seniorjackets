@@ -32,6 +32,7 @@ css_files=(
     "assets/css/style.css"
     "assets/css/responsive.css"
     "assets/css/main.css"
+    "assets/css/font-awesome.min.css"
 )
 
 for file in "${css_files[@]}"; do
@@ -61,6 +62,14 @@ else
     ((missing++))
 fi
 
+if [ -d "assets/fonts-fa" ]; then
+    fa_count=$(find assets/fonts-fa -name "*.woff*" | wc -l)
+    echo "✓ assets/fonts-fa/ (${fa_count} Font Awesome files)"
+else
+    echo "✗ assets/fonts-fa/ (MISSING)"
+    ((missing++))
+fi
+
 echo ""
 echo "Checking images..."
 if [ -f "assets/images/favicon.ico" ]; then
@@ -76,6 +85,26 @@ else
     echo "✗ assets/images/footer_logo.png (MISSING)"
     ((missing++))
 fi
+
+echo ""
+echo "Checking view thumbnails..."
+view_images=(
+    "assets/imgs/basic.jpeg"
+    "assets/imgs/front.png"
+    "assets/imgs/back.png"
+    "assets/imgs/left.png"
+    "assets/imgs/right.png"
+    "assets/imgs/inner.png"
+)
+
+for file in "${view_images[@]}"; do
+    if [ -f "$file" ]; then
+        echo "✓ $file"
+    else
+        echo "✗ $file (MISSING)"
+        ((missing++))
+    fi
+done
 
 echo ""
 echo "================================================"

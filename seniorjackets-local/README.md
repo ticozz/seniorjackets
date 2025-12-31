@@ -36,36 +36,47 @@ seniorjackets-local/
 
 ## Running the Application
 
-### Option 1: Simple HTTP Server (Python)
+### Recommended: Node.js Mock API Server (Required for Full Functionality)
 
+The Angular app requires backend API endpoints to load color options and other data. Use the included mock API server:
+
+```bash
+cd seniorjackets-local
+node api-server.js 8000
+```
+
+Then open your browser to: `http://localhost:8000`
+
+The mock API server:
+- Serves all static files (HTML, CSS, JS, images, fonts)
+- Provides `/api.php?api=getColors` endpoint for color data from config.json
+- Provides `/api.php?api=getPatches` endpoint for patch images
+- Provides `/api.php?api=getArtWorks` endpoint for clipart images
+- Enables CORS for local development
+
+### Alternative Options (Limited Functionality - Colors Won't Load)
+
+If you just want to view the UI without functional color selection:
+
+**Python HTTP Server:**
 ```bash
 cd seniorjackets-local
 python3 -m http.server 8000
 ```
 
-Then open your browser to: `http://localhost:8000`
-
-### Option 2: Node.js HTTP Server
-
+**Node.js HTTP Server:**
 ```bash
 cd seniorjackets-local
 npx http-server -p 8000
 ```
 
-Then open your browser to: `http://localhost:8000`
-
-### Option 3: PHP Built-in Server
-
+**PHP Built-in Server:**
 ```bash
 cd seniorjackets-local
 php -S localhost:8000
 ```
 
-Then open your browser to: `http://localhost:8000`
-
-### Option 4: VS Code Live Server
-
-If you have VS Code with the Live Server extension:
+**VS Code Live Server:**
 1. Right-click on `index.html`
 2. Select "Open with Live Server"
 
@@ -122,13 +133,13 @@ If you have VS Code with the Live Server extension:
 
 ## Original Website
 
-This is a scraped copy of: `http://designer.seniorjackets.com/`
 
-Parent site: `https://seniorjackets.com/`
+
+
 
 ## Copyright
 
-Copyright © 2017 SENIOR JACKETS
-A Buhendi Imperial Trading Brand
+Copyright © 2025 GPC
+A Gulf Professional Clothing Website
 
-This copy is for local development and educational purposes only.
+

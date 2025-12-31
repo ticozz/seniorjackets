@@ -8,21 +8,38 @@ Run the verification script to ensure all files are downloaded:
 ./verify-files.sh
 ```
 
-## 2. Start Local Server
+## 2. Start Mock API Server (Required for Colors)
 
-Choose one of the following methods:
+The app needs a backend API to load colors. Use the provided Node.js server:
 
-### Python (Recommended - works on most systems)
+```bash
+node api-server.js 8000
+```
+
+Or make it executable and run directly:
+
+```bash
+chmod +x api-server.js
+./api-server.js 8000
+```
+
+**IMPORTANT**: You must use the `api-server.js` file, not a simple HTTP server, because the app needs API endpoints to fetch color data.
+
+### Alternative: Simple HTTP Server (Colors won't work)
+
+If you just want to see the UI without colors:
+
+**Python**:
 ```bash
 python3 -m http.server 8000
 ```
 
-### Node.js
+**Node.js**:
 ```bash
 npx http-server -p 8000
 ```
 
-### PHP
+**PHP**:
 ```bash
 php -S localhost:8000
 ```
