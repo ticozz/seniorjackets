@@ -1,19 +1,13 @@
 {
   "version": 2,
-  "builds": [
+  "rewrites": [
     {
-      "src": "api/**/*.js",
-      "use": "@vercel/node"
-    }
-  ],
-  "routes": [
-    {
-      "src": "/api.php",
-      "dest": "/api/api.js"
+      "source": "/api.php",
+      "destination": "/api/api.js"
     },
     {
-      "src": "/save.php",
-      "dest": "/api/save.js"
+      "source": "/save.php",
+      "destination": "/api/save.js"
     }
   ]
 }
